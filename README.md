@@ -1,25 +1,34 @@
-# 📚 Censo Escolar - Projeto Acadêmico em Evolução
+# 📚 Censo Escolar - Versão Organizada
 
-Este projeto foi desenvolvido ao longo da minha trajetória na faculdade, como forma prática de aplicar os conhecimentos adquiridos em sala de aula.
+Este repositório é uma versão reorganizada e estruturada de um projeto desenvolvido ao longo da minha trajetória na faculdade.
 
-Ele representa minha evolução como desenvolvedor, desde os primeiros conceitos até implementações mais estruturadas.
+Ele representa a consolidação dos conhecimentos que fui adquirindo durante o curso.
 
-> ⚠️ O projeto começou da base, com estrutura simples e até desorganizada em alguns momentos — e isso é intencional.
-> Aqui é possível acompanhar meu progresso desde o início.
+---
+
+## 📌 Sobre a Origem do Projeto
+
+O projeto original foi sendo construído desde a base, aplicando conceitos aprendidos em sala de aula.
+
+Durante o processo, a estrutura ficou desorganizada em alguns momentos — e isso faz parte da evolução natural de aprendizado.
+
+Para acompanhar essa evolução desde o início, acesse o repositório original:
+
+👉 **Projeto original (com histórico completo de evolução):**  
+🔗 [LINK_DO_REPOSITORIO_ANTIGO](https://github.com/AquilaDavid/Faculdade/tree/master/P4/web%201/MinhaAppReact)
 
 ---
 
 ## 🎯 Objetivo
 
-Criar uma aplicação web para manipulação e visualização de dados do Censo Escolar, aplicando conceitos como:
+Criar uma aplicação web para manipulação de dados do Censo Escolar, aplicando conceitos como:
 
 - CRUD (Create, Read, Update, Delete)
-- Componentização
-- Estados e Props
+- Componentização em React
 - Paginação
-- Busca/Filtro
-- Estruturação de layout
-- Organização de projeto
+- Busca e Filtro
+- Organização de Layout
+- Gerenciamento de Estado
 
 ---
 
@@ -35,36 +44,19 @@ Criar uma aplicação web para manipulação e visualização de dados do Censo 
 
 ---
 
-## 📈 Evolução do Projeto
+## 🧠 O que esta versão representa
 
-Este repositório mostra:
-
-- A base inicial do projeto
-- Melhorias estruturais ao longo do tempo
-- Correções de layout
-- Implementação de busca
-- Paginação funcional
-- Edição com modal
+- Estrutura mais organizada
+- Separação de responsabilidades
+- Layout corrigido (Sticky Footer)
+- Busca funcional
+- Paginação funcionando corretamente
+- Edição via modal
 - Exclusão de registros
 
-A ideia é manter o histórico para visualizar claramente a evolução técnica.
-
 ---
 
-## 🧠 Aprendizados Aplicados
-
-Durante o desenvolvimento, foram aplicados conceitos como:
-
-- Organização de estados
-- Separação de responsabilidades
-- Manipulação de arrays (filter, map, slice)
-- Controle de paginação
-- Gerenciamento de formulário
-- Layout com Flexbox (Sticky Footer)
-
----
-
-## 🛠 Como Executar o Projeto
+## 🛠 Como Executar
 
 ```bash
 npm install
