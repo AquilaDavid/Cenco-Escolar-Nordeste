@@ -1,12 +1,71 @@
-# React + Vite
+# 📚 Censo Escolar - Projeto Acadêmico em Evolução
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto foi desenvolvido ao longo da minha trajetória na faculdade, como forma prática de aplicar os conhecimentos adquiridos em sala de aula.
 
-Currently, two official plugins are available:
+Ele representa minha evolução como desenvolvedor, desde os primeiros conceitos até implementações mais estruturadas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> ⚠️ O projeto começou da base, com estrutura simples e até desorganizada em alguns momentos — e isso é intencional.
+> Aqui é possível acompanhar meu progresso desde o início.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎯 Objetivo
+
+Criar uma aplicação web para manipulação e visualização de dados do Censo Escolar, aplicando conceitos como:
+
+- CRUD (Create, Read, Update, Delete)
+- Componentização
+- Estados e Props
+- Paginação
+- Busca/Filtro
+- Estruturação de layout
+- Organização de projeto
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+- React JS
+- Vite
+- React Router DOM
+- React Bootstrap
+- JavaScript
+- HTML5
+- CSS3
+
+---
+
+## 📈 Evolução do Projeto
+
+Este repositório mostra:
+
+- A base inicial do projeto
+- Melhorias estruturais ao longo do tempo
+- Correções de layout
+- Implementação de busca
+- Paginação funcional
+- Edição com modal
+- Exclusão de registros
+
+A ideia é manter o histórico para visualizar claramente a evolução técnica.
+
+---
+
+## 🧠 Aprendizados Aplicados
+
+Durante o desenvolvimento, foram aplicados conceitos como:
+
+- Organização de estados
+- Separação de responsabilidades
+- Manipulação de arrays (filter, map, slice)
+- Controle de paginação
+- Gerenciamento de formulário
+- Layout com Flexbox (Sticky Footer)
+
+---
+
+## 🛠 Como Executar o Projeto
+
+```bash
+npm install
+npm run dev
