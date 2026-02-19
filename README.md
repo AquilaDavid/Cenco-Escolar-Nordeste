@@ -15,7 +15,7 @@ Durante o processo, a estrutura ficou desorganizada em alguns momentos — e iss
 Para acompanhar essa evolução desde o início, acesse o repositório original:
 
 👉 **Projeto original (com histórico completo de evolução):**  
-🔗 [LINK_DO_REPOSITORIO_ANTIGO](https://github.com/AquilaDavid/Faculdade/tree/master/P4/web%201/MinhaAppReact)
+🔗 [LINK_DO_REPOSITORIO_ANTIGO](https://github.com/AquilaDavid/Faculdade/tree/master/P4/web%201)
 
 ---
 
